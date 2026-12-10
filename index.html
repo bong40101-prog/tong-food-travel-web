@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#173e32">
   <title>유튜버 맛집 지도 - 유튜브 추천 맛집·여행지 | 통도락여행</title>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/styles.css?v=20261127-official-launch">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261210-muse">
   <script type="module" src="./assets/app.js?v=20261124-ja-complete2"></script>
   <meta name="description" content="유튜버 맛집 지도 통도락여행. 유튜브에 나온 해외 맛집을 지도에서 채널별·지역별로 찾고 대표 메뉴와 위치를 한눈에 확인하세요.">
   <meta name="robots" content="index, follow">
@@ -127,8 +127,15 @@
       </div>
       <noscript><p class="empty">장소 검색과 필터를 사용하려면 자바스크립트를 켜 주세요.</p></noscript>
     </section>
-    <aside class="sidebar" aria-label="개발자 블로그와 피클 AI">
+    <aside class="sidebar" aria-label="Muse AI와 개발자 블로그">
       <div class="sidebar-inner">
+        <section data-promotion class="muse-panel" aria-labelledby="muse-title">
+          <p class="side-kicker">🤖 AI ASSISTANT</p>
+          <h2 id="muse-title">개인 AI 에이전트 'Muse'</h2>
+          <p class="muse-note">가입 후 48시간 이내에 설정에서 아래 초대 코드를 입력하면 우리 모두 Muse 토큰 10억 개를 받을 수 있습니다.</p>
+          <div class="muse-code">초대 코드 <strong>H3Z9G6</strong><button type="button" onclick="navigator.clipboard?.writeText('H3Z9G6').then(()=>{this.textContent='복사됨'})">복사</button></div>
+          <a class="side-link" href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">Muse 가입하기 <span aria-hidden="true">↗</span></a>
+        </section>
         <section aria-labelledby="blog-title" data-promotion>
           <p class="side-kicker">🟩 DEVELOPER’S JOURNAL</p>
           <h2 id="blog-title">통도락여행 개발자 블로그</h2>
@@ -136,18 +143,6 @@
           <a class="side-link" href="https://blog.naver.com/mkj2449" target="_blank" rel="noopener noreferrer">블로그 방문하기 <span aria-hidden="true">↗</span></a>
           <div class="blog-section-label">최근 게시물 <span>최신 3개</span></div>
           <div id="developer-blog-posts" class="blog-posts"></div>
-        </section>
-        <section data-promotion class="pickle-panel" aria-labelledby="pickle-title">
-          <p class="side-kicker">🤖 AI ASSISTANT</p>
-          <h2 id="pickle-title">손발 달린 AI 개인 비서 '피클'</h2>
-          <ol class="pickle-features">
-            <li>쿠팡·네이버 밀린 리뷰 자동 작성</li>
-            <li>선착순 할인쿠폰·특가 싹쓸이</li>
-            <li>숨은 돈·통신비 할인 찾아 먹기</li>
-            <li>대신 전화 걸어서 예약·문의하기</li>
-            <li>취소표·최저가 매물 24시간 감시</li>
-          </ol>
-          <a class="side-link" href="https://pickle.com/i/K2GRZDJQPSKY" target="_blank" rel="noopener noreferrer">무료로 비서 써보기 <span aria-hidden="true">↗</span></a>
         </section>
       </div>
     </aside></div>

@@ -141,16 +141,19 @@ html[lang="ja"] .release-notice [lang="ja"] { display: inline; }
 
 .sidebar { --side-border: rgba(0, 0, 0, .08); --side-muted: #6c757d; --side-green: #0ca678; position: sticky; top: 16px; min-width: 0; }
 .sidebar-inner { padding: 16px; color: #1a1a2e; background: #fff; border: 1px solid var(--side-border); border-radius: 16px; box-shadow: 0 2px 12px rgba(20, 50, 80, .025); max-height: calc(100dvh - 32px); overflow-y: auto; scrollbar-width: thin; }
-.sidebar p, .pickle-features { margin: 0 0 16px; color: var(--side-muted); font-size: 12px; line-height: 1.8; }
+.sidebar p { margin: 0 0 16px; color: var(--side-muted); font-size: 12px; line-height: 1.8; }
 .sidebar .side-kicker { margin-bottom: 12px; color: var(--side-green); font-size: 8px; font-weight: 700; letter-spacing: .7px; }
 .sidebar h2 { margin: 0 0 16px; font-size: 16px; font-weight: 700; line-height: 1.4; }
 .side-link { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 13px 14px; background: #ecf8f4; border-radius: 10px; color: #09674d; font-weight: 700; font-size: 12px; }
 .side-link:hover { text-decoration: underline; }
-.pickle-panel { margin-top: 18px; }
-.pickle-panel h2 { font-size: 13px; }
-.pickle-features { padding-inline-start: 18px; word-break: keep-all; overflow-wrap: anywhere; }
-.pickle-features li + li { margin-top: 8px; }
-.pickle-panel .side-link { background: #3b5bdb; color: #fff; }
+/* 2026-12-10: Muse invite replaced the Pickle panel and sits above the blog */
+.muse-panel { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--side-border); }
+.muse-panel h2 { font-size: 13px; }
+.sidebar .muse-note { margin-bottom: 12px; word-break: keep-all; overflow-wrap: anywhere; }
+.muse-code { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; padding: 8px 10px 8px 12px; border: 1px dashed #c9d3e3; border-radius: 9px; background: #f7f9fd; color: var(--side-muted); font-size: 11px; }
+.muse-code strong { flex: 1; color: #1a1a2e; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; letter-spacing: 1.5px; user-select: all; }
+.muse-code button { padding: 5px 9px; border: 0; border-radius: 6px; background: #e8edff; color: #3b5bdb; font-size: 11px; font-weight: 700; cursor: pointer; }
+.muse-panel .side-link { background: #3b5bdb; color: #fff; }
 .pagination { text-align: center; }
 .pagination button { margin: 16px 0; padding: 8px 16px; border: 1px solid var(--green); border-radius: 7px; background: var(--green); color: white; }
 .pagination p { margin: 0; color: var(--muted); font-size: 14px; }
